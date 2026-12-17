@@ -26,11 +26,11 @@
     "locale/*.json"
   ],
   "engines": {
-    "node": ">=24.9.0",
-    "dsh": "0.2.3-alpha.2"
+    "node": "^24.22.3 || >=26.13.1",
+    "dsh": "^0.3.0-rc.3"
   },
   "publishConfig": { "access": "public" },
-  "peerDependencies": { "@deepseek-ai/cordis": "4.2.0-alpha.1" },
+  "peerDependencies": { "@deepseek-ai/cordis": "^4.2.1" },
   "dependencies": {
     "@modelsensingprotocol/msp-ts": "0.1.0-a2",
     "croner": "11.0.1",
